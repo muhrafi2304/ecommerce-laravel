@@ -62,6 +62,12 @@ class CartService
         $this->repo->clear($user);
     }
 
+    public function getCount($user): int
+    {
+        $cart = $this->repo->getOrCreateForUser($user);
+        return $cart->items->sum('quantity');
+    }
+
     public function getTotal(Cart $cart): array
     {
         $subtotal = 0;

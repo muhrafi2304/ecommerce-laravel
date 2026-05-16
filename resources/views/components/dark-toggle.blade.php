@@ -1,5 +1,5 @@
 {{-- Dark Mode Toggle Component --}}
-<button id="dark-toggle-btn" class="material-symbols-outlined text-on-surface-variant hover:bg-surface-container-low transition-all duration-200 p-2 rounded-full" title="Toggle dark mode">
+<button id="dark-toggle-btn" class="material-symbols-outlined text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container transition-all duration-200 p-2 rounded-full" title="Toggle dark mode">
     light_mode
 </button>
 
@@ -21,6 +21,5 @@
         updateToggleIcon();
     });
 
-    // Initialize icon based on current theme
     updateToggleIcon();
 </script>
