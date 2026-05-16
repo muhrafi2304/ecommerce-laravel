@@ -1,0 +1,15 @@
+﻿{
+  "env": {
+    "TELEGRAM_BOT_TOKEN": "",
+    "TELEGRAM_CHAT_ID": "",
+    "GITLAB_TOKEN": "",
+    "GITLAB_REPO_URL": ""
+  },
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x .claude/telegram/*.sh)",
+      "Bash(bash .claude/telegram/manage.sh stop)",
+      "Bash(bash .claude/telegram/manage.sh start)"
+    ]
+  }
+}
